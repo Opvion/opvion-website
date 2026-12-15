@@ -70,9 +70,15 @@ npm ci --silent --no-audit --no-fund
 echo "▶ Building"
 npx vite build --base=/demo/ --outDir dist
 
+# The app draws its own mark inline; swap in the new symbol (and re-hash the
+# bundle, since /demo/assets/* is cached as immutable).
+python3 -I "$ROOT/tools/demo/patch-logo.py" dist
+
 echo "▶ Publishing to demo/"
 # Keep the captured fixtures; replace everything else.
 find "$ROOT/demo" -mindepth 1 -maxdepth 1 ! -name fixtures -exec rm -rf {} +
 cp -R dist/. "$ROOT/demo/"
+
+cp "$ROOT/favicon.svg" "$ROOT/demo/favicon.svg"   # site favicon, not the upstream one
 
 echo "✓ Built $REF into demo/"

@@ -26,8 +26,7 @@
     <nav id="navbar">
       <div class="nav-inner">
         <a href="index.html" class="logo">
-          <img src="opvion-logo.svg" alt="Opvion Logo" class="logo-icon" width="48" height="48">
-          <span class="wordmark">Opvion</span>
+          <img src="opvion-logo.svg" alt="Opvion" class="logo-img" width="180" height="52">
         </a>
         <ul class="nav-links">
           <li class="nav-dropdown-wrap">
@@ -113,8 +112,7 @@
       <div class="container footer-inner">
         <div class="footer-brand">
           <span class="logo">
-            <img src="opvion-logo.svg" alt="Opvion Logo" class="logo-icon" width="40" height="40">
-            <span class="wordmark">Opvion</span>
+            <img src="opvion-logo.svg" alt="Opvion" class="logo-img" width="146" height="42">
           </span>
           <p>One place for your complete financial picture.</p>
         </div>
