@@ -17,16 +17,16 @@
   --text: #f7f9fc;
   --text-2: #98a2b9;
   --text-3: #5f6982;
-  --blue: #4f8dff;
-  --blue-soft: rgba(79,141,255,0.15);
+  --accent: #d9962b;
+  --accent-soft: rgba(217,150,43,0.15);
   --green: #34d399;
   --green-soft: rgba(52,211,153,0.15);
-  --amber: #f5a623;
-  --amber-soft: rgba(245,166,35,0.16);
+  --amber: #a7afc2;
+  --amber-soft: rgba(255,255,255,0.08);
   --red: #f3665f;
 
   background:
-    radial-gradient(1100px 520px at 12% -8%, rgba(79,141,255,0.10), transparent 60%),
+    radial-gradient(1100px 520px at 12% -8%, rgba(217,150,43,.07), transparent 60%),
     radial-gradient(900px 500px at 100% 4%, rgba(139,124,246,0.08), transparent 55%),
     var(--bg);
   color: var(--text);
@@ -44,9 +44,9 @@
 .pf-page .eyebrow {
   display: flex; align-items: center; gap: 9px;
   font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
-  color: var(--blue); margin-bottom: 22px;
+  color: var(--accent); margin-bottom: 22px;
 }
-.pf-page .eyebrow::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 4px var(--blue-soft); }
+.pf-page .eyebrow::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
 .pf-page h1 { font-size: clamp(32px,4.6vw,54px); line-height: 1.06; letter-spacing: -.022em; font-weight: 700; max-width: 760px; margin-top: 32px; margin-bottom: 16px; }
 .pf-page .lede { color: var(--text-2); font-size: 17px; line-height: 1.6; max-width: 520px; margin-bottom: 40px; }
 
@@ -82,7 +82,7 @@
   transform: translateY(-6px); border-color: var(--border-strong);
   box-shadow: 0 30px 60px -24px rgba(0,0,0,.7);
 }
-.pf-page .card:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.pf-page .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .pf-page .card .art { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; pointer-events: none; }
 .pf-page .card .card-scene {
   position: absolute; top: 210px; left: 50%; margin: 0 0 0 -280px;
@@ -99,7 +99,7 @@
 .pf-page .card .copy { position: relative; padding: 38px 38px 0; }
 .pf-page .card .kicker {
   font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
-  color: var(--blue); margin-bottom: 14px;
+  color: var(--accent); margin-bottom: 14px;
 }
 .pf-page .card h3 { font-size: 27px; line-height: 1.25; letter-spacing: -.012em; font-weight: 700; }
 .pf-page .card .go {
@@ -115,7 +115,7 @@
 
 .pf-page .dots { display: flex; justify-content: center; gap: 8px; margin-top: 22px; }
 .pf-page .dots button { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,.18); border: none; padding: 0; cursor: pointer; transition: .2s; }
-.pf-page .dots button.on { background: var(--blue); transform: scale(1.35); }
+.pf-page .dots button.on { background: var(--accent); transform: scale(1.35); }
 
 /* ---------- detail sections ---------- */
 .pf-page .sections { margin-top: 110px; display: flex; flex-direction: column; gap: 120px; }
@@ -141,15 +141,15 @@
 .pf-page .content .intro { color: var(--text-2); font-size: 18px; line-height: 1.75; margin-bottom: 34px; max-width: 480px; }
 .pf-page .bullets { list-style: none; display: flex; flex-direction: column; gap: 20px; margin-bottom: 38px; }
 .pf-page .bullets li { position: relative; padding-left: 24px; font-size: 17.5px; line-height: 1.6; color: var(--text); display: flex; flex-wrap: wrap; align-items: center; gap: 11px; }
-.pf-page .bullets li::before { content: ""; position: absolute; left: 4px; top: 9px; width: 6px; height: 6px; border-radius: 50%; background: var(--blue); }
+.pf-page .bullets li::before { content: ""; position: absolute; left: 4px; top: 9px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
 .pf-page .pf-tag { font-size: 10.5px; font-weight: 700; letter-spacing: .04em; padding: 3px 8px; border-radius: 999px; }
 .pf-page .pf-tag.free { background: rgba(255,255,255,.08); color: #a7afc2; }
 .pf-page .pf-tag.basic { background: var(--green-soft); color: var(--green); }
-.pf-page .pf-tag.pro { background: var(--blue-soft); color: var(--blue); }
+.pf-page .pf-tag.pro { background: var(--accent-soft); color: var(--accent); }
 .pf-page .pf-tag.soon { background: var(--amber-soft); color: var(--amber); }
 .pf-page .pf-cta {
   display: inline-flex; align-items: center; gap: 9px;
-  background: var(--blue); color: #fff; font-size: 16px; font-weight: 600;
+  background: var(--accent); color: var(--on-accent); font-size: 16px; font-weight: 600;
   padding: 15px 27px; border-radius: 999px; text-decoration: none;
   transition: transform .15s, filter .15s;
 }
@@ -157,7 +157,7 @@
 
 /* mini UI bits inside figures */
 .pf-page .nw { display: flex; align-items: center; gap: 26px; }
-.pf-page .ring { width: 152px; height: 152px; border-radius: 50%; flex-shrink: 0; background: conic-gradient(var(--blue) 0 78%,rgba(255,255,255,.08) 78% 100%); display: flex; align-items: center; justify-content: center; }
+.pf-page .ring { width: 152px; height: 152px; border-radius: 50%; flex-shrink: 0; background: conic-gradient(var(--accent) 0 78%,rgba(255,255,255,.08) 78% 100%); display: flex; align-items: center; justify-content: center; }
 .pf-page .ring i { width: 118px; height: 118px; border-radius: 50%; background: #101526; display: flex; flex-direction: column; align-items: center; justify-content: center; font-style: normal; text-align: center; }
 .pf-page .ring .lbl { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--text-3); }
 .pf-page .ring .val { font-size: 21px; font-weight: 700; }
@@ -248,7 +248,7 @@
   font-size: 11px; font-weight: 600; color: var(--text-2); border: 1px solid var(--border-strong);
   border-radius: 999px; padding: 5px 11px;
 }
-.pf-page .spend-pills span.on { color: var(--text); border-color: var(--blue); background: var(--blue-soft); }
+.pf-page .spend-pills span.on { color: var(--text); border-color: var(--accent); background: var(--accent-soft); }
 .pf-page .spend-pills span.muted { color: var(--text-3); border-color: var(--border); }
 .pf-page .spend-total { font-size: 26px; font-weight: 700; margin-bottom: 14px; }
 .pf-page .spend-bars { display: block; width: 100%; height: auto; }
@@ -286,7 +286,7 @@
   border-bottom: 1px solid var(--border-strong); padding-bottom: 3px;
   transition: gap .2s, color .2s;
 }
-.pf-page .pf-more-link:hover { gap: 12px; color: var(--blue); }
+.pf-page .pf-more-link:hover { gap: 12px; color: var(--accent); }
 .pf-page .pf-more-link svg { width: 15px; height: 15px; }
 
 @media (max-width: 900px) {

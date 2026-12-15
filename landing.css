@@ -8,8 +8,8 @@ body[data-page="hero"] {
   --landing-text: #f7f9fc;
   --landing-text-2: #98a2b9;
   --landing-text-3: #5f6982;
-  --landing-blue: #4f8dff;
-  --landing-blue-soft: rgba(79,141,255,.15);
+  --landing-accent: #d9962b;
+  --landing-accent-soft: rgba(217,150,43,.15);
   --landing-green: #34d399;
   --landing-green-soft: rgba(52,211,153,.15);
   --landing-purple: #a78bfa;
@@ -20,7 +20,7 @@ body[data-page="hero"] {
   color: var(--landing-text);
 }
 
-body[data-page="hero"] #hero { padding: 128px 0 96px; background: radial-gradient(1100px 520px at 12% -8%, rgba(79,141,255,.10), transparent 60%), radial-gradient(900px 500px at 100% 4%, rgba(139,124,246,.08), transparent 55%), var(--landing-bg); }
+body[data-page="hero"] #hero { padding: 128px 0 96px; background: radial-gradient(1100px 520px at 12% -8%, rgba(217,150,43,.07), transparent 60%), radial-gradient(900px 500px at 100% 4%, rgba(139,124,246,.08), transparent 55%), var(--landing-bg); }
 body[data-page="hero"] .hero-bg { display: none; }
 /* ── Hero background: the app, being navigated ────────────────────────
    Five product views cycle on one laptop screen: each holds, drifts (the
@@ -127,20 +127,20 @@ body[data-page="hero"] .hero-laptop-cursor {
 body[data-page="hero"] .hero-content { position: relative; z-index: 1; width: 100%; gap: 48px; }
 body[data-page="hero"] .hero-left { flex: 1 1 50%; }
 body[data-page="hero"] .hero-right { flex: 1 1 50%; justify-content: center; }
-body[data-page="hero"] .hero-badge { border-color: rgba(79,141,255,.32); border-radius: 999px; background: var(--landing-blue-soft); color: var(--landing-blue); font-size: .85rem; padding: 8px 18px; }
+body[data-page="hero"] .hero-badge { border-color: rgba(217,150,43,.32); border-radius: 999px; background: var(--landing-accent-soft); color: var(--landing-accent); font-size: .85rem; padding: 8px 18px; }
 body[data-page="hero"] #hero h1 { max-width: 620px; font-size: clamp(2.25rem, 4.2vw, 3.5rem); font-weight: 700; line-height: 1.06; letter-spacing: -.022em; }
 body[data-page="hero"] .gradient-text { background: none; -webkit-text-fill-color: currentColor; color: var(--landing-text); }
 body[data-page="hero"] .hero-sub { max-width: 54ch; color: var(--landing-text-2); font-size: 1.0625rem; line-height: 1.65; }
 body[data-page="hero"] .btn-primary, body[data-page="hero"] .btn-ghost { border-radius: 999px; padding: 15px 30px; font-size: .95rem; }
-body[data-page="hero"] .btn-primary { background: var(--landing-blue); box-shadow: none; }
-body[data-page="hero"] .btn-primary:hover { background: var(--landing-blue); filter: brightness(1.08); box-shadow: none; }
+body[data-page="hero"] .btn-primary { background: var(--landing-accent); box-shadow: none; }
+body[data-page="hero"] .btn-primary:hover { background: var(--landing-accent); filter: brightness(1.08); box-shadow: none; }
 body[data-page="hero"] .btn-ghost { border-color: var(--landing-border-strong); color: var(--landing-text); background: var(--landing-panel-2); }
 body[data-page="hero"] .hero-believers { border-color: var(--landing-border); }
 /* The orbit is sized from one variable and everything inside it derives from
    that, so it can grow on a wide monitor without the ring, coins and centre
    drifting out of proportion. Holds at 520px until roughly 2000px wide. */
 body[data-page="hero"] .hero-nodes { position: relative; --nodes: clamp(520px, 26vw, 660px); width: var(--nodes); height: var(--nodes); }
-body[data-page="hero"] .center-node { width: calc(var(--nodes) * .254); height: calc(var(--nodes) * .254); background: var(--landing-blue); box-shadow: 0 0 60px rgba(79,141,255,.38); gap: 2px; }
+body[data-page="hero"] .center-node { width: calc(var(--nodes) * .254); height: calc(var(--nodes) * .254); background: radial-gradient(circle at 35% 28%, #1c2740, #0b1220 72%); box-shadow: 0 0 60px rgba(217,150,43,.22), inset 0 0 24px rgba(217,150,43,.08); gap: 2px; }
 body[data-page="hero"] .center-node .node-label { font-size: .8rem; }
 body[data-page="hero"] .orbit-node { --r: calc(var(--nodes) * .385); }
 body[data-page="hero"] .orbit-dot { width: calc(var(--nodes) * .142); height: calc(var(--nodes) * .142); --coin-t: 10px; animation: landing-orbit-spin 4s linear infinite; }
@@ -179,21 +179,21 @@ body[data-page="hero"] .orbit-red .coin-edge-ring--dark { border-color: #7a211d;
 
 body[data-page="hero"] #problem, body[data-page="hero"] #early-reactions { background: var(--landing-bg); }
 body[data-page="hero"] #solution, body[data-page="hero"] #contact { background: var(--landing-panel); }
-body[data-page="hero"] .section-label { display: flex; align-items: center; gap: 9px; color: var(--landing-blue); font-size: 14px; letter-spacing: .14em; margin-bottom: 22px; }
-body[data-page="hero"] .section-label::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--landing-blue); box-shadow: 0 0 0 4px var(--landing-blue-soft); }
+body[data-page="hero"] .section-label { display: flex; align-items: center; gap: 9px; color: var(--landing-accent); font-size: 14px; letter-spacing: .14em; margin-bottom: 22px; }
+body[data-page="hero"] .section-label::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--landing-accent); box-shadow: 0 0 0 4px var(--landing-accent-soft); }
 body[data-page="hero"] section h2 { color: var(--landing-text); font-size: clamp(30px,3.9vw,46px); font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
 body[data-page="hero"] .section-sub, body[data-page="hero"] .problem-card p, body[data-page="hero"] .feature-item p, body[data-page="hero"] .contact-left p, body[data-page="hero"] .perk { color: var(--landing-text-2); }
 body[data-page="hero"] .problem-card, body[data-page="hero"] .contact-form { border-color: var(--landing-border); border-radius: 20px; background: linear-gradient(165deg, rgba(255,255,255,.04), rgba(255,255,255,0)); }
 body[data-page="hero"] .problem-card:hover { border-color: var(--landing-border-strong); }
-body[data-page="hero"] .problem-num { color: var(--landing-blue); opacity: 1; }
+body[data-page="hero"] .problem-num { color: var(--landing-accent); opacity: 1; }
 body[data-page="hero"] .problem-subtitle { color: var(--landing-text) !important; }
-body[data-page="hero"] .feature-icon, body[data-page="hero"] .perk-icon { border-color: rgba(79,141,255,.30); border-radius: 10px; color: var(--landing-blue); background: var(--landing-blue-soft); }
+body[data-page="hero"] .feature-icon, body[data-page="hero"] .perk-icon { border-color: rgba(217,150,43,.30); border-radius: 10px; color: var(--landing-accent); background: var(--landing-accent-soft); }
 body[data-page="hero"] .screen-mockup { border-color: var(--landing-border); background: var(--landing-panel-2); border-radius: 20px; box-shadow: 0 30px 60px -28px rgba(0,0,0,.85); }
 body[data-page="hero"] .contact-form { background: var(--landing-panel-2); }
 body[data-page="hero"] .form-group input, body[data-page="hero"] .form-group select, body[data-page="hero"] .form-group textarea { border-color: var(--landing-border); background: rgba(255,255,255,.04); }
-body[data-page="hero"] .form-group input:focus, body[data-page="hero"] .form-group select:focus, body[data-page="hero"] .form-group textarea:focus { border-color: var(--landing-blue); box-shadow: 0 0 0 3px var(--landing-blue-soft); }
-body[data-page="hero"] .btn-submit { border-radius: 999px; background: var(--landing-blue); box-shadow: none; }
-body[data-page="hero"] .btn-submit:hover { background: var(--landing-blue); filter: brightness(1.08); box-shadow: none; }
+body[data-page="hero"] .form-group input:focus, body[data-page="hero"] .form-group select:focus, body[data-page="hero"] .form-group textarea:focus { border-color: var(--landing-accent); box-shadow: 0 0 0 3px var(--landing-accent-soft); }
+body[data-page="hero"] .btn-submit { border-radius: 999px; background: var(--landing-accent); box-shadow: none; }
+body[data-page="hero"] .btn-submit:hover { background: var(--landing-accent); filter: brightness(1.08); box-shadow: none; }
 
 /* No room for the laptop once the hero stacks — it just peeks out from
    behind the copy. */
